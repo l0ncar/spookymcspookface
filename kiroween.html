@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎃 KIROWEEN 🎃</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="fog"></div>
+    <div class="fog fog2"></div>
+    
+    <div class="container">
+        <header class="spooky-header">
+            <h1 class="glitch" data-text="KIROWEEN">KIROWEEN</h1>
+            <p class="subtitle">Enter if you dare...</p>
+        </header>
+
+        <div class="content-area">
+            <div class="ghost ghost1">👻</div>
+            <div class="ghost ghost2">👻</div>
+            <div class="ghost ghost3">👻</div>
+            
+            <div class="main-panel">
+                <div class="panel-header">
+                    <span class="skull">💀</span>
+                    <h2>Haunted Terminal</h2>
+                    <span class="skull">💀</span>
+                </div>
+                
+                <div class="terminal">
+                    <div id="output"></div>
+                    <div class="input-line">
+                        <span class="prompt">👻 $</span>
+                        <input type="text" id="command-input" placeholder="Type your command..." autofocus>
+                    </div>
+                </div>
+            </div>
+
+            <div class="side-panel">
+                <h3>🕷️ Spooky Stats 🕷️</h3>
+                <div class="stat">
+                    <span>Ghosts Encountered:</span>
+                    <span id="ghost-count" class="stat-value">0</span>
+                </div>
+                <div class="stat">
+                    <span>Fear Level:</span>
+                    <span id="fear-level" class="stat-value">😱</span>
+                </div>
+                <div class="stat">
+                    <span>Time:</span>
+                    <span id="spooky-time" class="stat-value">--:--</span>
+                </div>
+                
+                <button class="spooky-button" id="summon-btn">
+                    🔮 Summon Spirit 🔮
+                </button>
+                
+                <button class="spooky-button" id="scream-btn">
+                    😱 SCREAM 😱
+                </button>
+            </div>
+        </div>
+
+        <div class="pumpkin-row">
+            <span class="pumpkin">🎃</span>
+            <span class="pumpkin">🎃</span>
+            <span class="pumpkin">🎃</span>
+            <span class="pumpkin">🎃</span>
+            <span class="pumpkin">🎃</span>
+        </div>
+    </div>
+
+    <audio id="spooky-sound" src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2/LDciUFLIHO8tiJNwgZaLvt559NEAxQp+PwtmMcBjiR1/LMeSwFJHfH8N2QQAoUXrTp66hVFApGn+DyvmwhBSuBzvLZiTYIGGi77OeeSwwPUKfj8LZjHAY4kdfyzHksBSR3x/DdkEAKFF606+uoVRQKRp/g8r5sIQUrgs7y2Ik2CBhpvOznnksMD1Cn4/C2YxwGOJHX8sx5LAUkd8fw3ZBBChRftOvrqFUUCkaf4PK+bCEFK4LO8tmJNggYabzs555LDA9Qp+PwtmMcBjiR1/LMeSwFJHfH8N2QQQoUX7Tr66hVFApGn+DyvmwhBSuCzvLZiTYIGGm87OeeSwwPUKfj8LZjHAY4kdfyzHksBSR3x/DdkEEKFF+06+uoVRQKRp/g8r5sIQUrgs7y2Yk2CBhpvOznnksMD1Cn4/C2YxwGOJHX8sx5LAUkd8fw3ZBBChRftOvrqFUUCkaf4PK+bCEFK4LO8tmJNggYabzs555LDA9Qp+PwtmMcBjiR1/LMeSwFJHfH8N2QQQoUX7Tr66hVFApGn+DyvmwhBSuCzvLZiTYIGGm87OeeSwwPUKfj8LZjHAY4kdfyzHksBSR3x/DdkEEKFF+06+uoVRQKRp/g8r5sIQUrgs7y2Yk2CBhpvOznnksMD1Cn4/C2YxwGOJHX8sx5LAUkd8fw3ZBBChRftOvrqFUUCkaf4PK+bCEFK4LO8tmJNggYabzs555LDA9Qp+PwtmMcBjiR1/LMeSwFJHfH8N2QQQoUX7Tr66hVFApGn+DyvmwhBSuCzvLZiTYIGGm87OeeSwwPUKfj8LZjHAY4kdfyzHksBSR3x/DdkEEKFF+06+uoVRQKRp/g8r5sIQUrgs7y2Yk2CBhpvOznnksMD1Cn4/C2Yx==" preload="auto"></audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
